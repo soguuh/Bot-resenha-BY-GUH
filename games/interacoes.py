@@ -63,7 +63,7 @@ class Interacoes(commands.Cog):
         porcentagem = random.randint(0, 100)
 
         embed = discord.Embed(
-            tittle="💜 Bot By Guh • Ship",
+            title="💜 Bot By Guh • Ship",
             description=(
                 f"**{membro1.display_name}** x "
                 f"**{membro2.display_name}**\n\n"
@@ -107,10 +107,10 @@ class Interacoes(commands.Cog):
         ]
 
         embed = discord.Embed(
-            tittle="🫂 Abraço virtual",
+            title="🫂 Abraço virtual",
             description=(
                 f"{interaction.user.mention} mandou um abraço para "
-                f"{membro.choice(frases)}"
+                f"{random.choice(frases)}"
             ),
             color=COR
         )

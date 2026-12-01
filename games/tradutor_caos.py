@@ -7,17 +7,16 @@ from discord import app_commands
 
 
 IDIOMAS = {
-    "Espanhol": "es",
-    "Francês": "fr",
     "Alemão": "de",
-    "Italiano": "it",
-    "Japonês": "ja",
-    "Russo": "ru",
-    "Turco": "tr",
+    "Francês": "fr",
+    "Inglês": "en",
     "Árabe": "ar",
-    "Hindi": "hi"
+    "Espanhol": "es",
+    "Japonês": "ja",
+    "Chinês": "zh-CN",
+    "Inglês (Reino Unido)": "en",
+    "Suíça (alemão)": "de"
 }
-
 
 async def traduzir(session, texto, origem, destino):
 
@@ -77,7 +76,8 @@ class TradutorCaos(commands.Cog):
 
         await interaction.response.defer()
 
-        idiomas = random.sample(list(IDIOMAS.items()), 5)
+        idiomas = list(IDIOMAS.items())
+        random.shuffle(idiomas)
 
         atual = frase
         idioma_atual = "pt"
