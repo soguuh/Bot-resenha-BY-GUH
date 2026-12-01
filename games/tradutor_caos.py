@@ -1,4 +1,3 @@
-
 import random
 import aiohttp
 import discord
@@ -81,33 +80,35 @@ class TradutorCaos(commands.Cog):
         idiomas = random.sample(list(IDIOMAS.items()), 5)
 
         atual = frase
+        idioma_atual = "pt"
         etapas = []
 
         try:
             async with aiohttp.ClientSession() as session:
 
                 for nome, codigo in idiomas:
+
                     atual = await traduzir(
                         session,
                         atual,
-                        "pt",
+                        idioma_atual,
                         codigo
                     )
 
+                    idioma_atual = codigo
                     etapas.append((nome, atual))
 
                 resultado = await traduzir(
                     session,
                     atual,
-                    idiomas[-1][1],
+                    idioma_atual,
                     "pt"
                 )
 
             descricao = ""
 
             for nome, texto in etapas:
-                trecho = texto[:500]
-                descricao += f"**{nome}:** {trecho}\n\n"
+                descricao += f"**{nome}:** {texto[:500]}\n\n"
 
             embed = discord.Embed(
                 title="🌎 Tradutor do Caos",

@@ -1210,7 +1210,7 @@ class GuhBot(commands.Bot):
             "games.detetive",
             "games.portal",
             "games.tribunal",
-            "games.tradutor_caos.py",
+            "games.tradutor_caos",
             "games.calcular",
             "games.mestre_mandou",
             "games.leilao",
