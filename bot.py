@@ -1231,6 +1231,15 @@ class GuhBot(commands.Bot):
 
             "precos.preco",
 
+            ## sistemas adiminstrativos e interativos
+
+            "sistemas.ajuda",
+            "sistemas.perfil",
+            "sistemas.status",
+            "sistemas.anunciar",
+            "sistemas.sugerir",
+            "sistemas.logs",
+
         ]
 
         for extensao in extensoes:
@@ -1882,7 +1891,7 @@ async def sortear(ctx, *, opcoes: str):
 
 @bot.tree.command(
     name="help",
-    description="Lista os comandos disponíveis do DROPZIN."
+    description="Lista os comandos disponíveis do Bot By Guh."
 )
 async def help_command(interaction: discord.Interaction):
 
