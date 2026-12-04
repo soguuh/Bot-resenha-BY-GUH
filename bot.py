@@ -1218,6 +1218,7 @@ class GuhBot(commands.Bot):
             "games.loja",
             "games.mercado",
             "games.interacoes",
+            "games.arcade",
 
             ## sistema de mídia
             "media.baixar",
