@@ -1230,7 +1230,6 @@ class GuhBot(commands.Bot):
 
             ## ofertas pro cs
 
-            "precos.preco",
 
             ## sistemas adiminstrativos e interativos
 
