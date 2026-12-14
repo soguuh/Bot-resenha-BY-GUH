@@ -10,6 +10,7 @@ config_secrets.py
 venv/
 __pycache__/
 *.py[cod]
+*.egg-info/
 
 # Banco de dados
 *.db
@@ -19,6 +20,7 @@ __pycache__/
 # Logs e temporários
 *.log
 *.tmp
+.pytest_cache/
 
 # VS Code
 .vscode/
